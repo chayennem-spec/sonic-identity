@@ -139,9 +139,9 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 </section>
 
 <section class="step" data-addr="aw://why" data-label="The why" data-hue="2" data-drain>
-<span class="kicker">It isn't your work</span>
+<span class="kicker">Your session worked</span>
 <h2 data-words>One beautiful session vs. <span class="g">years of rehearsal.</span></h2>
-<p data-words>They've rehearsed the old identity for years. One hour can't hold all of that. A recording gets skipped. A song gets replayed.</p>
+<p data-words>They've rehearsed the old identity for years. One hour can't hold all of that. A session recording gets skipped. A song gets replayed again and again.</p>
 <button class="btn" data-next type="button">&gt; So what holds it <span class="cur">_</span></button>
 </section>
 
@@ -180,7 +180,7 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 <section class="step" data-addr="aw://offer" data-label="The offer" data-hue="4">
 <span class="kicker">A new offer for your practice</span>
 <h2 data-words>Music your clients carry everywhere, <span class="g">and a new way to grow your practice.</span></h2>
-<p id="echo">A membership for practitioners. Share the songs with your clients inside your packages and programs, with practitioner rights in writing. The waitlist sees the terms first.</p>
+<p id="echo">A membership for practitioners. Share the songs with your clients inside your packages and programs, with practitioner rights in writing.</p>
 <button class="btn" data-next type="button">&gt; I want in <span class="cur">_</span></button>
 </section>
 
@@ -281,7 +281,7 @@ function go(i){if(i<0||i>=S.length||i===cur||lock)return;lock=true;tSpeed=i>cur?
  var drain=s.hasAttribute('data-drain');document.body.classList.toggle('drain',drain);
  tCalm=s.dataset.addr==='aw://breathe'?1:0;tPull=1;if(s.dataset.addr==='aw://breathe')breathe();
  if(s.dataset.addr==='aw://deeper')countdown();
- if(s.dataset.addr==='aw://offer'&&answers.slip){document.getElementById('echo').textContent='You said your clients start slipping '+answers.slip+'. Activated Audio will be a membership for practitioners, made for exactly that stretch. You share the songs with your clients as part of your packages, programs and sessions, with practitioner rights in writing. Final terms are in progress, and the waitlist sees them first.';}
+ if(s.dataset.addr==='aw://offer'&&answers.slip){document.getElementById('echo').textContent='You said your clients start slipping '+answers.slip+'. This is made for exactly that stretch. A membership for practitioners. Share the songs with your clients inside your packages and programs, with practitioner rights in writing.';}
  setTimeout(function(){tSpeed=1;lock=false;},1000);}
 var bHeld=0,bT=0,bDone=0;
 function breathe(){var b=document.getElementById('breath');b.textContent='Hold';b.classList.remove('in');bDone=0;document.getElementById('bhint').textContent='Press and hold the circle as you breathe in. Let go as you breathe out.';}
