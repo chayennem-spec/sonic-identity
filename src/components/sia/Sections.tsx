@@ -529,7 +529,7 @@ const OFFERS = [
     label: "",
     name: "The Instant Recognition Anthem",
     line: "One signature song that says your name before you do",
-    desc: "Want to start with one song? That’s a smart move, and this is it. It’s built from your story and your archetype, so when it plays under your walk-on, your launch video or your podcast open, people know it’s you before you say a word. The lyrics come from your own words, and I keep refining until it sounds like the woman you already are.",
+    desc: "Want to start with one song? That’s a smart move, and this is it. It’s built from your story and your archetype, so when it plays under your walk-on, your launch video or your podcast open, people know it’s you before you say a word. The lyrics come from how you want your brand to be expressed, and I keep refining until it sounds like the woman you already are.",
     includes: [
       "One signature song, with up to 10 hours spent on it",
       "Your Sonic Blueprint: the plan your song is built on",
@@ -549,7 +549,7 @@ const OFFERS = [
       rows: [
         ["Up to 10 hours spent on your song alone: your voice memos, your brand, then making, listening and refining until it sounds like you", "Included"],
         ["Your Sonic Blueprint, made by me from your intake and voice memos: your archetype, sound palette and lyric world", "$297 value"],
-        ["Your custom Anthem: lyrics from your own words, produced, finished and mastered", "$2,500 value"],
+        ["Your custom Anthem: lyrics written from how you want your brand to be expressed, produced, finished and mastered", "$2,500 value"],
         ["A 30-second cut for reels, ads and your podcast", "Included"],
         ["First Listen call: a private 20-minute call with me", "Included"],
         ["One refinement round, in writing and voice notes", "Included"],
