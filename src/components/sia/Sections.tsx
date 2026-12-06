@@ -506,7 +506,7 @@ const OFFERS = [
       "First track in about 7 days, your full sound world in about 4 to 6 weeks",
     ],
     because: "Your brand gets one sound people recognize everywhere, and it’s never licensed to anyone else.",
-    plan: "$8,000 · or 3 payments of $2,800",
+    plan: "By application · your investment comes with my reply",
     value: {
       title: "Instant Recognition Atelier",
       rows: [
@@ -520,9 +520,6 @@ const OFFERS = [
         ["The First Listen Promise", "Included"],
         ["Brand-use rights in writing, licensed to your brand alone", "Included"],
       ],
-      oneByOne: "$10,297",
-      yoursLabel: "Your Atelier",
-      yours: "$8,000",
     },
     cta: "Apply for the Atelier",
     href: LINKS.apply,
@@ -627,14 +624,18 @@ export function Offers() {
                       </li>
                     ))}
                   </ul>
-                  <p className="sia-offer__value-total">
-                    <span>Bought one by one</span>
-                    <span className="sia-mono">{o.value.oneByOne}</span>
-                  </p>
-                  <p className="sia-offer__value-yours">
-                    <span>{o.value.yoursLabel}</span>
-                    <span>{o.value.yours}</span>
-                  </p>
+                  {"oneByOne" in o.value && (
+                    <>
+                      <p className="sia-offer__value-total">
+                        <span>Bought one by one</span>
+                        <span className="sia-mono">{o.value.oneByOne}</span>
+                      </p>
+                      <p className="sia-offer__value-yours">
+                        <span>{o.value.yoursLabel}</span>
+                        <span>{o.value.yours}</span>
+                      </p>
+                    </>
+                  )}
                   <p className="sia-offer__value-terms">
                     Full terms on the <a href="/terms">Terms of Purchase</a> page.
                   </p>
@@ -950,7 +951,7 @@ export const FAQ = [
   },
   {
     q: "How much is it?",
-    a: "The Anthem is $2,500, or 2 payments of $1,300. The Atelier is $8,000, or 3 payments of $2,800. Every price is right here, out in the open.",
+    a: "The Anthem is $2,500, or 2 payments of $1,300, and you can start it today. The Atelier is by application: I read yours myself, and my reply comes with what I’d recommend for your brand and the investment, within 2 business days.",
   },
   {
     q: "Where do I start?",
