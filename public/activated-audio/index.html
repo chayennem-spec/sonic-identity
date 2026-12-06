@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Activated Audio · Follow the sound</title>
-<meta name="description" content="Activated Audio: hypnotic identity-shift songs for NLP practitioners, hypnotists, healers and coaches. Music for after Wednesday. Join the waitlist.">
+<meta name="description" content="Activated Audio: hypnotic identity-shift songs for NLP practitioners, hypnotherapists, spiritual coaches and energy healers. Music for after Wednesday. Join the waitlist.">
 <meta property="og:title" content="Activated Audio · Music for after Wednesday">
 <meta property="og:description" content="Hypnosis opens the door. The music keeps them walking through it. Join the waitlist.">
 <meta property="og:image" content="https://www.sonicidentityarchitect.com/after-wednesday/after-wednesday-app-preview.webp">
@@ -26,7 +26,7 @@ body.drain canvas#c{filter:saturate(.15) brightness(.7)}
 .week span{color:rgba(138,127,152,.45);transition:color .8s,text-shadow .8s}
 .week span.lit{color:var(--ink);text-shadow:0 0 10px rgba(139,156,245,.8)}
 .week span.now{color:var(--peri);text-shadow:0 0 14px rgba(139,156,245,1)}
-.week span.slip{color:#9A8FA8;text-shadow:none;animation:jit 2.6s infinite steps(1)}
+.week span.slip{color:#9A8FA8;text-shadow:none;opacity:.6}
 .week .s{display:none}
 @media (max-width:560px){.week{gap:7px}.week .l{display:none}.week .s{display:inline}}
 #back,#snd{visibility:hidden}body.deep #back,body.deep #snd{visibility:visible}
@@ -38,7 +38,8 @@ body.drain canvas#c{filter:saturate(.15) brightness(.7)}
 .kicker{font:12px var(--mono);letter-spacing:.24em;text-transform:uppercase;color:var(--peri)}
 h1,h2{text-shadow:0 2px 24px rgba(6,3,10,.85);margin:0;font-weight:800;text-transform:uppercase;letter-spacing:-.015em;line-height:1.02;text-wrap:balance}
 h1{font-size:clamp(32px,6.4vw,64px)}h2{font-size:clamp(26px,5vw,48px)}
-.g{text-shadow:none;background:linear-gradient(90deg,var(--blue),var(--violet));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent}
+.g{text-shadow:none;background-image:linear-gradient(180deg,rgba(255,255,255,.30),rgba(255,255,255,0) 52%),linear-gradient(105deg,rgba(255,255,255,0) 40%,rgba(235,240,255,.6) 50%,rgba(255,255,255,0) 60%),linear-gradient(90deg,#7A9CFF 0%,#6670F2 38%,#8A5CEC 68%,#B488F7 100%);background-size:100% 100%,300% 100%,100% 100%;background-repeat:no-repeat;background-position:0 0,130% 0,0 0;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;filter:drop-shadow(0 0 6px rgba(6,3,14,.9)) drop-shadow(0 0 14px rgba(6,3,14,.6)) drop-shadow(0 0 22px rgba(98,54,194,.3));animation:sheen 8s ease-in-out infinite}
+@keyframes sheen{0%,15%{background-position:0 0,130% 0,0 0}55%,100%{background-position:0 0,-30% 0,0 0}}
 p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18px);line-height:1.65;color:var(--soft);max-width:520px;text-wrap:pretty}
 .w{display:inline-block;opacity:0;transform:translateY(8px);filter:blur(6px);transition:opacity .6s ease,transform .7s ease,filter .6s ease}
 .on .w{opacity:1;transform:none;filter:none}
@@ -66,6 +67,8 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 .trk .ic{width:34px;height:34px;flex:none;border-radius:50%;border:1px solid var(--peri);display:flex;align-items:center;justify-content:center}
 .trk .ic svg{width:12px;height:12px;fill:var(--ink)}
 .trk b{font:600 13px var(--mono);letter-spacing:.1em;display:block}
+.trk .tg{display:block;font:600 10px var(--mono);letter-spacing:.18em;text-transform:uppercase;color:var(--peri);margin-top:4px}.trk[aria-pressed=true] .tg{color:#fff}
+.np{font:12px var(--mono);letter-spacing:.06em;color:var(--peri);margin-top:-6px}
 .trk em{font-style:normal;color:var(--mute);font:12px var(--mono)}
 .trk .eq{margin-left:auto;display:flex;gap:3px;align-items:flex-end;height:16px;opacity:0}
 .trk[aria-pressed=true] .eq{opacity:1}
@@ -78,6 +81,8 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 @media (max-width:560px){.chips{grid-template-columns:1fr 1fr}.breath{width:150px;height:150px}.foot .hide-s{display:none}}
 @media (max-height:700px){.foot{display:none}.step{gap:14px}.chip{min-height:46px;padding:10px}.stage{padding-top:64px;padding-bottom:24px}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important}.step,.w,.breath{transition:opacity .3s!important;transform:none!important;filter:none!important}}
+.link.fb{font-size:12px;opacity:.7;margin-top:2px}
+.stage::before{content:'';position:fixed;left:50%;top:50%;width:min(150vw,1100px);height:min(95vh,900px);transform:translate(-50%,-50%);background:radial-gradient(ellipse at center,rgba(7,4,15,.7) 0%,rgba(7,4,15,.52) 38%,rgba(7,4,15,.25) 62%,rgba(7,4,15,0) 78%);pointer-events:none;z-index:-1}
 </style>
 </head>
 <body>
@@ -90,15 +95,15 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 <button id="snd" type="button" aria-pressed="false" aria-label="Pause or play the music">Music</button>
 </div>
 
-<audio id="a1" src="/after-wednesday/audio/i-choose-a-new-timeline.m4a" preload="none" loop></audio>
-<audio id="a2" src="/after-wednesday/audio/mahalo-aloha.m4a" preload="none" loop></audio>
+<audio id="a1" src="/after-wednesday/audio/i-choose-a-new-timeline.m4a" preload="none"></audio>
+<audio id="a2" src="/after-wednesday/audio/mahalo-aloha.m4a" preload="none"></audio>
 
 <main class="stage" aria-live="polite">
 
 <section class="step on" data-addr="aw://gate" data-label="Begin" data-hue="0">
-<span class="kicker">You found it early.</span>
+<span class="kicker">Your private invitation</span>
 <h1>What happens to the shift <span class="g">after Wednesday?</span></h1>
-<p>Activated Audio: music for between sessions, made for NLP practitioners, hypnotists and healers. Best with headphones.</p>
+<p>Activated Audio: hypnotic music for between sessions, made for NLP practitioners, hypnotherapists, spiritual coaches and energy healers. Best with headphones.</p>
 <button class="btn" id="enter" type="button">&gt; Put my headphones in <span class="cur">_</span></button>
 </section>
 
@@ -115,7 +120,7 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 </section>
 
 <section class="step" data-addr="aw://monday" data-label="Monday" data-hue="1">
-<span class="kicker">Monday · 7:12 pm</span>
+<span class="kicker">Monday · 11:12 am</span>
 <h2 data-words>Your client closes Zoom feeling like a <span class="g">whole new person.</span></h2>
 <p data-words>Lighter. Clearer. They can feel it in their body, and you can hear it in their voice.</p>
 <button class="btn" data-next type="button">&gt; Then what <span class="cur">_</span></button>
@@ -123,7 +128,7 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 
 <section class="step" data-addr="aw://wednesday" data-label="Wednesday" data-hue="2" data-drain>
 <span class="kicker">Wednesday · 2:04 pm</span>
-<h2 class="glitch">Then the old self clocks back in.</h2>
+<h2>Then the old self clocks back in.</h2>
 <p>Hear that? Everything goes a little far away. When do your clients usually start slipping?</p>
 <div class="chips" data-single data-reply="r1" data-key="slip">
 <button class="chip" type="button" data-say="That's the gap this music is made for." data-echo="a day or two after your sessions">A day or two after</button>
@@ -136,25 +141,26 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 </section>
 
 <section class="step" data-addr="aw://why" data-label="The why" data-hue="2" data-drain>
-<span class="kicker">It isn't your work</span>
+<span class="kicker">Your session worked</span>
 <h2 data-words>One beautiful session vs. <span class="g">years of rehearsal.</span></h2>
-<p data-words>They've been rehearsing the old identity for years, and that's a lot to ask of one hour. Between sessions, a recording of your voice quietly turns into homework, and homework is usually the first thing to go.</p>
+<p data-words>They've rehearsed the old identity for years. One hour can't hold all of that. A session recording gets skipped. A song gets replayed again and again.</p>
 <button class="btn" data-next type="button">&gt; So what holds it <span class="cur">_</span></button>
 </section>
 
 <section class="step" data-addr="aw://music" data-label="The missing piece" data-hue="3" data-bloom>
 <span class="kicker">Listen. That's the difference.</span>
 <h2 data-words>Music is woven into <span class="g">who we are.</span></h2>
-<p data-words>Every culture on record has made it. Babies respond to rhythm long before they can speak. Words set to a melody tend to stick, melodies replay on their own, and one song can bring a whole feeling back in seconds.</p>
-<button class="btn" data-next type="button">&gt; Let me choose a song <span class="cur">_</span></button>
+<p data-words>Your brain is wired for music. A melody sticks. One song brings a whole feeling back in seconds. And the right one can help regulate the nervous system and bring someone back into their body.</p>
+<button class="btn" data-next type="button">&gt; Show me the songs <span class="cur">_</span></button>
 </section>
 
 <section class="step" data-addr="aw://listen" data-label="Listen" data-hue="3">
 <span class="kicker">The first listen</span>
 <h2>Hypnosis opens the door. <span class="g">The music keeps them walking through it.</span></h2>
+<p class="np" id="np">This is the song that's been playing since you entered.</p>
 <div class="player">
-<button class="trk" type="button" data-track="a1"><span class="ic"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span><span><b>01 · I CHOOSE A NEW TIMELINE</b><em>7:14</em></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
-<button class="trk" type="button" data-track="a2"><span class="ic"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span><span><b>02 · MAHALO ALOHA</b><em>(Hoʻoponopono) · 5:53</em></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<button class="trk" type="button" data-track="a1"><span class="ic"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span><span><b>01 · I CHOOSE A NEW TIMELINE</b><em>7:14</em><small class="tg"></small></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
+<button class="trk" type="button" data-track="a2"><span class="ic"><svg viewBox="0 0 12 12"><path d="M2 1l9 5-9 5z"/></svg></span><span><b>02 · MAHALO ALOHA</b><em>(Hoʻoponopono) · 5:53</em><small class="tg"></small></span><span class="eq" aria-hidden="true"><i></i><i></i><i></i></span></button>
 </div>
 <button class="btn" data-next type="button">&gt; Where would I use it <span class="cur">_</span></button>
 </section>
@@ -175,17 +181,18 @@ p{text-shadow:0 1px 14px rgba(6,3,10,.9);margin:0;font-size:clamp(15px,1.6vw,18p
 
 <section class="step" data-addr="aw://offer" data-label="The offer" data-hue="4">
 <span class="kicker">A new offer for your practice</span>
-<h2 data-words>Something your clients take home, <span class="g">and something you can sell.</span></h2>
-<p id="echo">Activated Audio will be a paid membership for practitioners. Add it to your packages, offer it as an upsell or make it part of your coaching, with practitioner rights in writing. Final terms are in progress, and the waitlist sees them first.</p>
+<h2 data-words>Music your clients carry everywhere, <span class="g">and a new way to grow your practice.</span></h2>
+<p id="echo">A membership for practitioners. Share the songs with your clients inside your packages and programs, with practitioner rights in writing.</p>
 <button class="btn" data-next type="button">&gt; I want in <span class="cur">_</span></button>
 </section>
 
 <section class="step" data-addr="aw://open" data-label="The door" data-hue="4">
 <span class="kicker">The door is open</span>
 <h2>Get the <span class="g">first listen.</span></h2>
-<p>Five quick questions, then your email. You'll hear the first tracks and the pricing before anyone else, and your answers help shape the first collection.</p>
-<a class="btn solid" href="https://chayennemallari.eden.so/form/after-wednesday" target="_top">Save my spot →</a>
+<p>Five quick questions, then your email. You hear the first tracks before anyone else, and waitlist members get a waitlist-only price when doors open.</p>
+<a class="btn solid" href="https://chayennemallari.eden.so/form/after-wednesday" target="_blank" rel="noopener">Save my spot →</a>
 <a class="link" href="details/" target="_top">Read the full details</a>
+<a class="link fb" href="https://chayennemallari.eden.so/form/first-listen" target="_blank" rel="noopener">Already listened? Tell me what you felt →</a>
 </section>
 
 </main>
@@ -213,10 +220,11 @@ function initAudio(){
 }
 function fadeTo(v,t){if(!gain)return;var n=AC.currentTime;gain.gain.cancelScheduledValues(n);gain.gain.setValueAtTime(gain.gain.value,n);gain.gain.linearRampToValueAtTime(v,n+(t||1.5));}
 function muffle(on){if(!lp)return;var n=AC.currentTime;lp.frequency.cancelScheduledValues(n);lp.frequency.setValueAtTime(lp.frequency.value,n);lp.frequency.exponentialRampToValueAtTime(on?420:18000,n+2.2);}
-function play(id){initAudio();var el=document.getElementById(id);if(ct&&ct!==id){var o=document.getElementById(ct);o.pause();}ct=id;if(AC&&AC.state==='suspended')AC.resume();el.play().catch(function(){});soundOn=true;fadeTo(.85,2.5);sync();}
+var moved=false;function play(id){initAudio();if(ct&&ct!==id)moved=true;var el=document.getElementById(id);if(ct&&ct!==id){var o=document.getElementById(ct);o.pause();}ct=id;if(AC&&AC.state==='suspended')AC.resume();el.play().catch(function(){});soundOn=true;fadeTo(.85,2.5);sync();}
 function stop(){if(ct){fadeTo(0,.6);var el=document.getElementById(ct);setTimeout(function(){el.pause();},650);}soundOn=false;sync();}
 var sb=document.getElementById('snd');
-function sync(){sb.textContent=soundOn?'\u275A\u275A Pause':'\u25B6 Play';sb.setAttribute('aria-pressed',soundOn);document.querySelectorAll('.trk').forEach(function(t){var on=soundOn&&t.dataset.track===ct;t.setAttribute('aria-pressed',on);});}
+['a1','a2'].forEach(function(id){document.getElementById(id).addEventListener('ended',function(){if(ct!==id||!soundOn)return;var nx=id==='a1'?'a2':'a1';var el=document.getElementById(nx);try{el.currentTime=0}catch(e){}play(nx);});});
+function sync(){sb.textContent=soundOn?'\u275A\u275A Pause':'\u25B6 Play';sb.setAttribute('aria-pressed',soundOn);document.querySelectorAll('.trk').forEach(function(t){var on=soundOn&&t.dataset.track===ct;t.setAttribute('aria-pressed',on);var g=t.querySelector('.tg');if(g)g.textContent=t.dataset.track===ct?(soundOn?'\u25CF Now playing':'Paused \u00B7 tap to play'):'Up next \u00B7 tap to switch';});var np=document.getElementById('np');if(np)np.textContent=soundOn?(ct==='a1'&&!moved?'Hear that? This is the song that\u2019s been playing since you entered.':(ct==='a1'?'Now playing: I Choose a New Timeline.':'Now playing: Mahalo Aloha (Hoʻoponopono).')):'Tap a song to keep listening.';}
 sb.addEventListener('click',function(){soundOn?stop():play(ct||'a1');});
 /* tunnel */
 var c=document.getElementById('c'),x=c.getContext('2d'),W,H,D=Math.min(devicePixelRatio||1,2);
@@ -257,7 +265,7 @@ function draw(ts){
  for(var j=0;j<parts.length;j++){var p=parts[j];p.z-=.0016*speed*dt/16;p.a+=.00035*dt*(1/p.z)*.4;if(p.z<=.02){parts[j]=np(false);continue;}
   var kk=1/p.z,d=p.r*m*.05*kk,px=cx+Math.cos(p.a)*d,py=cy+Math.sin(p.a)*d;if(px<-40||px>W+40||py<-40||py>H+40){parts[j]=np(false);continue;}
   var s=Math.min(30,(4+5*kk))*D*.6,cc2=col(p.r);x.font=s+'px ui-monospace,Menlo,monospace';x.fillStyle='rgba('+cc2+','+Math.min(1,(1-p.z)*1.4)*.8*(1-calm*.9)+')';x.fillText(p.g,px,py);}
- var gr=x.createRadialGradient(cx,cy,0,cx,cy,m*.07*(1+lvl*.8));var oc=col(.5);gr.addColorStop(0,'rgba(220,225,255,'+(.32+lvl*.3)*(1-calm*.75)+')');gr.addColorStop(.35,'rgba('+oc+','+(.45*(1-calm*.6))+')');gr.addColorStop(1,'rgba('+oc+',0)');
+ var gr=x.createRadialGradient(cx,cy,0,cx,cy,m*.07*(1+lvl*.8));var oc=col(.5);gr.addColorStop(0,'rgba(150,160,235,'+(.16+lvl*.14)*(1-calm*.75)+')');gr.addColorStop(.35,'rgba('+oc+','+(.28*(1-calm*.6))+')');gr.addColorStop(1,'rgba('+oc+',0)');
  x.fillStyle=gr;x.beginPath();x.arc(cx,cy,m*.07*(1+lvl*.8),0,6.283);x.fill();
  if(!RM||ts<100)requestAnimationFrame(draw);
 }
@@ -276,7 +284,7 @@ function go(i){if(i<0||i>=S.length||i===cur||lock)return;lock=true;tSpeed=i>cur?
  var drain=s.hasAttribute('data-drain');document.body.classList.toggle('drain',drain);
  tCalm=s.dataset.addr==='aw://breathe'?1:0;tPull=1;if(s.dataset.addr==='aw://breathe')breathe();
  if(s.dataset.addr==='aw://deeper')countdown();
- if(s.dataset.addr==='aw://offer'&&answers.slip){document.getElementById('echo').textContent='You said your clients start slipping '+answers.slip+'. Activated Audio will be a paid membership for practitioners, made for exactly that stretch. Add it to your packages, offer it as an upsell or make it part of your coaching, with practitioner rights in writing. Final terms are in progress, and the waitlist sees them first.';}
+ if(s.dataset.addr==='aw://offer'&&answers.slip){document.getElementById('echo').textContent='You said your clients start slipping '+answers.slip+'. This is made for exactly that stretch. A membership for practitioners. Share the songs with your clients inside your packages and programs, with practitioner rights in writing.';}
  setTimeout(function(){tSpeed=1;lock=false;},1000);}
 var bHeld=0,bT=0,bDone=0;
 function breathe(){var b=document.getElementById('breath');b.textContent='Hold';b.classList.remove('in');bDone=0;document.getElementById('bhint').textContent='Press and hold the circle as you breathe in. Let go as you breathe out.';}
@@ -284,7 +292,7 @@ function breathe(){var b=document.getElementById('breath');b.textContent='Hold';
  function down(e){if(S[cur].dataset.addr!=='aw://breathe'||bDone)return;e.preventDefault();try{b.setPointerCapture(e.pointerId)}catch(_){}bHeld=Date.now();b.textContent='Breathe in';b.classList.add('in');tSpeed=.15;tPull=.45;if(navigator.vibrate)navigator.vibrate(12);}
  function up(){if(!bHeld)return;var held=Date.now()-bHeld;bHeld=0;b.classList.remove('in');tSpeed=1;tPull=1;
   if(held<1500){b.textContent='Hold';document.getElementById('bhint').textContent='Slower. Keep holding while you breathe all the way in.';return;}
-  bDone=1;b.textContent='And let go';tSpeed=2.5;tPull=1.25;tCalm=.4;setTimeout(function(){tPull=1;},1400);document.getElementById('bhint').textContent='Good. That\u2019s the first shift.';
+  bDone=1;b.textContent='And let go';tSpeed=2.5;tPull=1.25;tCalm=.4;setTimeout(function(){tPull=1;},1400);document.getElementById('bhint').textContent='Feel that? You\u2019re back in your body. That\u2019s the first shift.';
   clearTimeout(bT);bT=setTimeout(function(){if(S[cur].dataset.addr==='aw://breathe')go(cur+1);},4200);}
  b.addEventListener('pointerdown',down);b.addEventListener('pointerup',up);b.addEventListener('pointercancel',up);b.addEventListener('contextmenu',function(e){e.preventDefault()});
  b.addEventListener('keydown',function(e){if((e.key===' '||e.key==='Enter')&&!e.repeat){down(e)}});b.addEventListener('keyup',function(e){if(e.key===' '||e.key==='Enter')up()});
