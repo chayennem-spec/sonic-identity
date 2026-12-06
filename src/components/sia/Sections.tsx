@@ -542,7 +542,7 @@ const OFFERS = [
       "On Spotify and in the music libraries, if you want it (with a bonus ad song)",
       "Its full price comes off the Atelier within 30 days of delivery",
     ],
-    because: "It’s built from how you talk and who you are, so it sounds like you from the first note. And it’s never licensed to another brand.",
+    because: "It’s built from your identity and the energy of your brand, so the second it plays, your people feel exactly what you want them to feel. And it’s never licensed to another brand.",
     plan: "$2,500 · or 2 payments of $1,300",
     value: {
       title: "Instant Recognition Anthem",
@@ -830,7 +830,8 @@ export function About() {
               As a hair extension specialist, I was changing how a woman looked on the outside, so I built
               playlists for how I wanted her to feel on the inside: confident, magnetic, an untouchable
               badass. When the music matched her energy, she sat up taller, she walked out feeling
-              more like herself. Same chair, same service, different sound. Now? I do that for your brand.
+              more like herself, and she often would add one more product to her purchase before she left. Same chair, same
+              service, different sound. Now? I do that for your brand.
             </p>
             <p>
               I’m a certified hypnotherapist and NLP trainer, and I built an eight-archetype Sonic
