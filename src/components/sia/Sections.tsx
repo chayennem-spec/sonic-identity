@@ -43,9 +43,9 @@ export function Positioning() {
         <div className="sia-pos__head sia-reveal">
           <p className="sia-mono sia-kicker">The atelier</p>
           <h2 className="sia-display">
-            For founders who take their brand <span className="sia-nw"><em>seriously</em>.</span>
+            For founders <span className="sia-nw">and <em>icons</em>.</span>
           </h2>
-          <p className="sia-hand">Including how it sounds.</p>
+          <p className="sia-hand">Including how you sound.</p>
         </div>
         <div className="sia-pos__grid sia-reveal">
           {PILLARS.map((p) => (
@@ -156,9 +156,10 @@ export function WhySound() {
 
 const FOR_HER = [
   "Built the business, hired the team, and gets booked for the stage (and the podcast, and the panel).",
-  "Wears the tailored piece, not the trending one, and wants her brand to do the same.",
-  "Is done with courses and homework, and has zero interest in logging into one more thing.",
-  "Walks into rooms where people already know her name. Now she wants them to know her sound.",
+  "Buys the tailored piece, never the trend, and expects her brand to do the same.",
+  "Doesn’t want more homework. She hires the best, hands it over and gets back to leading.",
+  "Walks into rooms where people already know her name. Next, she wants them to know her sound.",
+  "Is building the brand people still talk about in ten years, not the one trending this week.",
 ];
 
 export function ForHer() {
@@ -166,9 +167,9 @@ export function ForHer() {
     <section className="sia sia-forher sia-rule" id="for-her">
       <div className="sia-wrap sia-forher__grid">
         <div className="sia-reveal">
-          <p className="sia-mono sia-kicker">This is for the female founder who...</p>
+          <p className="sia-mono sia-kicker">This is for the founder who...</p>
           <h2 className="sia-display">
-            You built the brand. Now let them <span className="sia-nw"><em>hear</em> it.</span>
+            You’re already the icon in the room. Now let them <span className="sia-nw"><em>hear</em> it.</span>
           </h2>
         </div>
         <div className="sia-reveal">
@@ -180,7 +181,7 @@ export function ForHer() {
               </li>
             ))}
           </ol>
-          <p className="sia-hand">Sounds like you, doesn’t it? Let’s find out what your brand should sound like.</p>
+          <p className="sia-hand">Sounds like you? Then your brand should, too.</p>
         </div>
       </div>
     </section>
@@ -239,15 +240,15 @@ export function Method() {
       <div className="sia-wrap">
         <div className="sia-sound__head sia-reveal">
           <div>
-            <p className="sia-mono sia-kicker">The method · The S.O.U.N.D. Framework</p>
+            <p className="sia-mono sia-kicker">The method · Five decisions</p>
             <h2 className="sia-display">
               How a signature sound <span className="sia-nw">is <em>built</em>.</span>
             </h2>
           </div>
           <p>
             Five decisions. One sound people know is you. You don’t need to know what a minor key is.
-            That’s my job. Your Sonic Archetype tells me who you are, and the S.O.U.N.D. Framework turns
-            it into your sound: Style, Outcome, Undertone, Narrative, Delivery. You talk about your brand,
+            That’s my job. Your Sonic Archetype tells me who you are, and five decisions turn it into
+            your sound: Style, Outcome, Undertone, Narrative, Delivery. You talk about your brand,
             I take it from there. Nothing gets pulled from a stock library, and nothing gets borrowed
             from someone else’s brand.
           </p>
@@ -277,7 +278,7 @@ export function MethodSection() {
 
 const LETTERS = ["S", "O", "U", "N", "D"];
 
-/** The S.O.U.N.D. Framework as a sideways film strip, pinned while you scroll. */
+/** The five decisions as a sideways film strip, pinned while you scroll. */
 export function MethodReel() {
   const pinRef = useRef<HTMLDivElement>(null);
   const trackRef = useRef<HTMLDivElement>(null);
@@ -324,19 +325,19 @@ export function MethodReel() {
 
   const shown = Math.min(5, Math.max(0, active + 1));
   return (
-    <section className="sia sia-reel sia-rule" id="method" aria-label="The S.O.U.N.D. Framework">
+    <section className="sia sia-reel sia-rule" id="method" aria-label="The five decisions">
       <div className="sia-wrap sia-reel__intro">
         <div className="sia-sound__head">
           <div>
-            <p className="sia-mono sia-kicker">The method · The S.O.U.N.D. Framework</p>
+            <p className="sia-mono sia-kicker">The method · Five decisions</p>
             <h2 className="sia-display">
               How a signature sound <span className="sia-nw">is <em>built</em>.</span>
             </h2>
           </div>
           <p>
             Five decisions. One sound people know is you. You don’t need to know what a minor key is.
-            That’s my job. Your Sonic Archetype tells me who you are, and the S.O.U.N.D. Framework turns
-            it into your sound: Style, Outcome, Undertone, Narrative, Delivery. You talk about your brand,
+            That’s my job. Your Sonic Archetype tells me who you are, and five decisions turn it into
+            your sound: Style, Outcome, Undertone, Narrative, Delivery. You talk about your brand,
             I take it from there. Nothing gets pulled from a stock library, and nothing gets borrowed
             from someone else’s brand.
           </p>
@@ -595,7 +596,7 @@ export function Offers() {
             Choose your <span className="sia-nw">way <em>in</em>.</span>
           </h2>
           <p className="sia-offers__lead">
-            There are three ways in, so pick the one that matches how much you want off your plate (spoiler: the answer is usually all of it).
+            Three ways in. Pick the one that matches how much you want off your plate. (Spoiler: icons usually hand over all of it.)
           </p>
         </div>
         <div className="sia-offers__grid">
@@ -752,7 +753,7 @@ export function Proof() {
       <div className="sia-wrap">
         <p className="sia-mono sia-kicker sia-reveal">Heard in the wild</p>
         <h2 className="sia-display sia-reveal">
-          Signature sounds that embody <span className="sia-nw"><em>their brand identity</em>.</span>
+          Founders who are known <span className="sia-nw"><em>by ear</em>.</span>
         </h2>
         <div className="sia-heard__grid">
           {HEARD.map((h) => (
@@ -999,6 +1000,7 @@ export function FinalCta() {
             music playing is so obviously you that people know whose room they’re in before you say a
             word. That’s the whole brief.
           </p>
+          <p className="sia-hand">Icons aren’t remembered for what they borrowed.</p>
           <p className="sia-body sia-final__line">
             Start with the free audit and meet your Sonic Archetype. It’s nine quick questions. Or, if
             you already know (and I think you do), get your Anthem today.

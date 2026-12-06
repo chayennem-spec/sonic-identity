@@ -120,7 +120,7 @@ export function SiteFooter() {
             <span className="sia-tagline">Chayenne Mallari</span>
             <p className="sia-footer__line">
               Chayenne Mallari is the Sonic Identity Architect. She designs signature sounds for female
-              founders, coaches and personal brands, helping you become recognized, remembered, and felt
+              founders, icons and personal brands, helping you become recognized, remembered, and felt
               without being seen.
             </p>
           </div>

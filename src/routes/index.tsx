@@ -20,9 +20,9 @@ import {
   Positioning,
 } from "../components/sia/Sections";
 
-const TITLE = "Sonic Identity & Sound Branding for Female Founders | Chayenne Mallari";
+const TITLE = "Sonic Identity & Sound Branding for Founders and Icons | Chayenne Mallari";
 const DESCRIPTION =
-  "Signature songs and sound branding for female founders and coaches, by Sonic Identity Architect Chayenne Mallari. Be known by ear before you say a word.";
+  "Signature songs and sound branding for female founders and icons, by Sonic Identity Architect Chayenne Mallari. Be known by ear before you say a word.";
 
 export const Route = createFileRoute("/")({
   head: () => ({

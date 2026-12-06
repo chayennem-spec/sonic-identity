@@ -152,13 +152,13 @@ export function HeroSound() {
       <div className="sia-wrap sia-hero__inner">
         <h1 className="sia-hero__h1">
           <span className="sia-mono sia-kicker sia-hero__eyebrow">
-            A strategy-led sonic identity atelier for female founders
+            A sonic identity atelier for founders and icons
           </span>
           <span className="sia-display sia-hero__big sia-hero__big--wide">
             Your brand looks expensive. It sounds <span className="sia-nw"><em>borrowed</em>.</span>
           </span>
         </h1>
-        <p className="sia-hero__tag">Signature sounds made for your brand alone, so you’re recognized, remembered and felt everywhere you show up. Be heard before you’re even seen.</p>
+        <p className="sia-hero__tag">Signature sounds made for your brand alone. People already know you on sight. Now they’ll know you by ear: recognized, remembered and felt before you’re even seen.</p>
         <p className="sia-hero__sub">
           You art-directed every photo and rewrote every caption at least twice. Then you let this morning’s trending audio decide how your brand feels. Let’s fix the one part of your brand you didn’t design.
         </p>

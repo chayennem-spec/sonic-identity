@@ -108,8 +108,8 @@ export function MeetTheLab() {
             <span style={{ whiteSpace: "nowrap" }}>Press <em>play</em>.</span>
           </h2>
           <p className="si-lab__sub">
-            This is my own signature sound. Now picture yours playing the second your launch video
-            opens, before anyone sees your face.
+            This is my own signature sound. Now picture yours: your launch video opens, the lights
+            drop, your walk-on starts, and the room knows it’s you before you reach the mic.
           </p>
           {HERO_MEDIA.fullSong && <SongPlayer />}
           <p className="si-mono si-lab__note">Best with headphones</p>
