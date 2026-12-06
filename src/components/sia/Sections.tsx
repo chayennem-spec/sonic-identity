@@ -32,7 +32,7 @@ export function Ticker() {
 const PILLARS = [
   { n: "01", t: "Strategy first", d: "Every sound starts with your Sonic Blueprint: your archetype, your palette, your lyric world. Your sound is planned before a single note is made." },
   { n: "02", t: "Built to last", d: "A sound that holds up long after the launch. Brand-use rights in writing, licensed to your brand alone, with no expiry and no renewals." },
-  { n: "03", t: "Made for one brand", d: "Never a stock library, never this week’s trend, never licensed to another brand. Up to 10 hours go into every song." },
+  { n: "03", t: "Made for one brand", d: "Never a stock library, never this week’s trend, never licensed to another brand. Made for your brand, and no one else’s." },
 ];
 
 /** Positioning, right under the hero: what this is, who it's for, why it lasts. */
@@ -529,7 +529,7 @@ const OFFERS = [
     label: "",
     name: "The Instant Recognition Anthem",
     line: "One signature song that says your name before you do",
-    desc: "Want to start with one song? That’s a smart move, and this is it. It’s built from your story and your archetype, so when it plays under your walk-on, your launch video or your podcast open, people know it’s you before you say a word. Up to 10 hours go into your song alone: reading your intake and voice memos, studying your brand, building your Sonic Blueprint, shaping your lyrics from your own words, producing, then listening, refining and listening again until it sounds like you.",
+    desc: "Want to start with one song? That’s a smart move, and this is it. It’s built from your story and your archetype, so when it plays under your walk-on, your launch video or your podcast open, people know it’s you before you say a word. The lyrics come from your own words, and I keep refining until it sounds like the woman you already are.",
     includes: [
       "One signature song, with up to 10 hours spent on it",
       "Your Sonic Blueprint: the plan your song is built on",
@@ -542,7 +542,7 @@ const OFFERS = [
       "On Spotify and in the music libraries, if you want it (with a bonus ad song)",
       "Its full price comes off the Atelier within 30 days of delivery",
     ],
-    because: "Up to 10 hours go into your song alone, from how you talk to how it lands. And it’s never licensed to another brand.",
+    because: "It’s built from how you talk and who you are, so it sounds like you from the first note. And it’s never licensed to another brand.",
     plan: "$2,500 · or 2 payments of $1,300",
     value: {
       title: "Instant Recognition Anthem",
@@ -830,8 +830,7 @@ export function About() {
               As a hair extension specialist, I was changing how a woman looked on the outside, so I built
               playlists for how I wanted her to feel on the inside: confident, magnetic, an untouchable
               badass. When the music matched her energy, she sat up taller, she walked out feeling
-              more like herself, and she often would add one more product to her purchase before she left. Same chair, same
-              service, different sound. Now? I do that for your brand.
+              more like herself. Same chair, same service, different sound. Now? I do that for your brand.
             </p>
             <p>
               I’m a certified hypnotherapist and NLP trainer, and I built an eight-archetype Sonic

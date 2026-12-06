@@ -160,7 +160,7 @@ export function HeroSound() {
         </h1>
         <p className="sia-hero__tag">Signature sounds made for your brand alone. People already know you on sight. Now they’ll know you by ear: recognized, remembered and felt before you’re even seen.</p>
         <p className="sia-hero__sub">
-          You art-directed every photo and rewrote every caption at least twice. Then you let this morning’s trending audio decide how your brand feels. Let’s fix the one part of your brand you didn’t design.
+          You art-directed every photo and rewrote every caption at least twice. Then you let this morning’s trending audio decide how your brand feels. Let’s design the one part of your brand you left to chance.
         </p>
         <div className="sia-hero__ctas">
           <a className="sia-btn sia-btn--red" href={LINKS.audit} target="_blank" rel="noreferrer">
