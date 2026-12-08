@@ -1333,3 +1333,40 @@
 
 /* Header wordmark: flat, no emboss (Nov 9, 2026) */
 .sia-wordmark { filter: none !important; color: var(--sia-bone, #efe9dc) !important; -webkit-text-stroke: 0; text-shadow: none !important; }
+
+/* ---------- Editorial serif layer (Vogue, Dec 2026) ----------
+   Big headlines stay Helvetica, accents stay Lipstick. Vogue carries the
+   second tier: offer names, song titles, the method words and pull lines. */
+@font-face {
+  font-family: "Vogue";
+  src: url("/fonts/vogue.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+:root { --sia-vogue: "Vogue", Didot, "Bodoni Moda", Georgia, serif; }
+.sia .sia-offer h3,
+.sia .sia-promise h3,
+.sia .sia-heard__song,
+.sia .sia-reel__word,
+.sia .sia-letter h3,
+.sia .sia-pos__item h3,
+.sia .sia-ig__copy h3 {
+  font-family: var(--sia-vogue);
+  font-weight: 400;
+  letter-spacing: 0.01em;
+  word-spacing: -0.08em;
+  line-height: 1.02;
+}
+.sia .sia-offer h3 { font-size: clamp(28px, 2.5vw, 36px); }
+.sia-heard__song { font-size: clamp(30px, 3.2vw, 44px); }
+.sia-reel__word { font-size: clamp(30px, 3.8vw, 46px); }
+.sia-hero__eyebrow { letter-spacing: 0.18em; }
+.sia .sia-lead {
+  font-family: var(--sia-vogue);
+  font-weight: 400;
+  font-size: clamp(22px, 2vw, 28px);
+  line-height: 1.2;
+  letter-spacing: 0.01em;
+  word-spacing: -0.08em;
+}
