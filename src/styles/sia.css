@@ -1371,3 +1371,13 @@
   font-size: clamp(24px, 2.2vw, 30px);
   line-height: 1.25;
 }
+
+/* ---------- One sans, one serif (Dec 2026) ----------
+   Helvetica for every sans job (body, buttons, labels), Editor's Note for
+   the elegant layer, Lipstick for accents, Space Mono for tiny labels. */
+.sia, .si { font-family: var(--sia-display); }
+.sia .sia-btn, .si .si-btn, .sia-btn, .si-btn { font-family: var(--sia-display); }
+.sia-tagline { font-family: var(--sia-display); }
+.sia-article__body h3, .sia-terms .sia-article__body h3 { font-family: var(--sia-serif); font-weight: 400; font-size: 1.5em; }
+.si .si-display { font-family: var(--sia-display); font-weight: 700; text-transform: uppercase; letter-spacing: -0.04em; line-height: 0.92; }
+.si .si-hand { font-family: var(--sia-lipstick); }
