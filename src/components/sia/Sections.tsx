@@ -157,7 +157,7 @@ export function WhySound() {
 const FOR_HER = [
   "Built the business, hired the team, and gets booked for the stage (and the podcast, and the panel).",
   "Buys the tailored piece, never the trend, and expects her brand to do the same.",
-  "Doesn’t want more homework. She hires the best, hands it over and gets back to leading.",
+  "Knows she’s iconic. She’s building a name the whole world will know, not just her niche.",
   "Walks into rooms where people already know her name. Next, she wants them to know her sound.",
   "Is building the brand people still talk about in ten years, not the one trending this week.",
 ];
